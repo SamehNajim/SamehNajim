@@ -18,6 +18,7 @@ and the integrations between them.
 
 | Project | What it shows |
 | --- | --- |
+| [dotnet-failure-modes](https://github.com/SamehMohamedEl-Sayed/dotnet-failure-modes) | Lost updates, duplicate messages, cache stampedes and other backend failures, each with a test that reproduces it and a test that shows the fix. Includes guides to [distributed failures](https://github.com/SamehMohamedEl-Sayed/dotnet-failure-modes/blob/main/docs/distributed-failures.md) and [EF Core query costs](https://github.com/SamehMohamedEl-Sayed/dotnet-failure-modes/blob/main/docs/ef-core-queries.md) |
 | [AIAgent](https://github.com/SamehMohamedEl-Sayed/AIAgent) | A .NET 10 platform for running AI agents, with Clean Architecture, DDD, CQRS, a transactional outbox, multi-tenancy and provider failover. CI runs the tests, CodeQL and an image scan |
 | [microservices-kubernetes-journey](https://github.com/SamehMohamedEl-Sayed/microservices-kubernetes-journey) | A 12-week lab on sagas, messaging, resilience and Kubernetes, built around one order system. In progress |
 | [ai-engineering-journey](https://github.com/SamehMohamedEl-Sayed/ai-engineering-journey) | An 8-week plan for moving from .NET into AI engineering: RAG, agents, MCP and evaluation. In progress |
@@ -26,8 +27,11 @@ and the integrations between them.
 
 My contributions and their real status are in the
 [open-source contributions log](https://github.com/SamehMohamedEl-Sayed/open-source-contributions-log).
-The latest is a fix for wall-clock delays in the
-[YARP rate limiter](https://github.com/dotnet/yarp/pull/3099), currently in review.
+Recent pull requests, submitted and not yet merged when this was written:
+
+- [dotnet/yarp#3099](https://github.com/dotnet/yarp/pull/3099): use `TimeProvider` for the rate limiter's delays
+- [dotnet/docs#57302](https://github.com/dotnet/docs/pull/57302): correct what the Channels article says about closed channels and back pressure
+- [dotnet/docs#57301](https://github.com/dotnet/docs/pull/57301): correct how to replace a distributed cache value
 
 ## Skills
 
@@ -43,5 +47,7 @@ The latest is a fix for wall-clock delays in the
 | Current focus | AI engineering: RAG, AI agents, MCP and evaluation, with .NET and Python |
 
 ## Contact
+
+Portfolio: [samehmohamedel-sayed.github.io](https://samehmohamedel-sayed.github.io/)
 
 Email: [samehm903@gmail.com](mailto:samehm903@gmail.com)
