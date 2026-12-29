@@ -29,6 +29,8 @@ My contributions and their real status are in the
 [open-source contributions log](https://github.com/SamehMohamedEl-Sayed/open-source-contributions-log).
 Recent pull requests, submitted and not yet merged when this was written:
 
+- [npgsql/npgsql#6829](https://github.com/npgsql/npgsql/pull/6829): stop a failed transaction from being reported as committed in two-phase commit
+- [DapperLib/Dapper#2331](https://github.com/DapperLib/Dapper/pull/2331): stop large unsigned values from turning negative in mapped members
 - [dotnet/yarp#3099](https://github.com/dotnet/yarp/pull/3099): use `TimeProvider` for the rate limiter's delays
 - [dotnet/docs#57302](https://github.com/dotnet/docs/pull/57302): correct what the Channels article says about closed channels and back pressure
 - [dotnet/docs#57301](https://github.com/dotnet/docs/pull/57301): correct how to replace a distributed cache value
