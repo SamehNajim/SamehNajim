@@ -1,6 +1,6 @@
 # Sameh Najim
 
-**Lead .NET Engineer | Microservices | Distributed Systems | Event-Driven Architecture | Cloud-Native Engineering**
+**Lead .NET Engineer | Microservices | Distributed Systems | Cloud-Native Engineering | AI Engineering**
 
 I build backend systems with .NET in Riyadh, Saudi Arabia. I have 10+ years of
 experience, mostly on large government platforms: digital services, financial services
@@ -22,17 +22,25 @@ and the integrations between them.
 | [microservices-kubernetes-journey](https://github.com/SamehMohamedEl-Sayed/microservices-kubernetes-journey) | A 12-week lab on sagas, messaging, resilience and Kubernetes, built around one order system. In progress |
 | [ai-engineering-journey](https://github.com/SamehMohamedEl-Sayed/ai-engineering-journey) | An 8-week plan for moving from .NET into AI engineering: RAG, agents, MCP and evaluation. In progress |
 
+## Open source
+
+My contributions and their real status are in the
+[open-source contributions log](https://github.com/SamehMohamedEl-Sayed/open-source-contributions-log).
+The latest is a fix for wall-clock delays in the
+[YARP rate limiter](https://github.com/dotnet/yarp/pull/3099), currently in review.
+
 ## Skills
 
 | Area | Technologies |
 | --- | --- |
 | Backend | C#, .NET, ASP.NET Core, Entity Framework Core, SQL Server |
 | Architecture | Microservices, Domain-Driven Design, Clean Architecture, CQRS |
-| Integration | Apigee proxies and flows, REST APIs |
-| Observability | Elasticsearch, Logstash, Kibana, Elastic APM |
+| Messaging and caching | RabbitMQ, Redis |
+| Integration | Apigee proxies and flows, YARP, REST APIs, Camunda |
+| Observability | Elasticsearch, Logstash, Kibana, Elastic APM, OpenTelemetry |
+| Delivery | Docker, Kubernetes, Azure DevOps |
 | Frontend | Vue.js |
-| Practising in labs | Kubernetes, Kafka, RabbitMQ |
-| Learning | RAG, AI agents, MCP, Semantic Kernel, Python |
+| Current focus | AI engineering: RAG, AI agents, MCP and evaluation, with .NET and Python |
 
 ## Contact
 
