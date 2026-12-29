@@ -19,6 +19,9 @@ and the integrations between them.
 | Project | What it shows |
 | --- | --- |
 | [dotnet-failure-modes](https://github.com/SamehNajim/dotnet-failure-modes) | Lost updates, duplicate messages, cache stampedes and other backend failures, each with a test that reproduces it and a test that shows the fix. Includes guides to [distributed failures](https://github.com/SamehNajim/dotnet-failure-modes/blob/main/docs/distributed-failures.md) and [EF Core query costs](https://github.com/SamehNajim/dotnet-failure-modes/blob/main/docs/ef-core-queries.md) |
+| [dotnet-observability-playbook](https://github.com/SamehNajim/dotnet-observability-playbook) | Why traces, metrics and logs fail to explain an incident. Each problem has a test that shows the telemetry broken and a test that shows it fixed, with OpenTelemetry, RabbitMQ and PostgreSQL |
+| [dotnet-rag-starter](https://github.com/SamehNajim/dotnet-rag-starter) | Answers from documents, with citations, using pgvector. Vector, full-text and hybrid search are measured on the same questions, including where hybrid search did worse |
+| [mcp-server-dotnet-examples](https://github.com/SamehNajim/mcp-server-dotnet-examples) | An MCP server that stays safe when the model is wrong. Covers tenant isolation, authorization, human approval and prompt injection |
 | [AIAgent](https://github.com/SamehNajim/AIAgent) | A .NET 10 platform for running AI agents, with Clean Architecture, DDD, CQRS, a transactional outbox, multi-tenancy and provider failover. CI runs the tests, CodeQL and an image scan |
 | [microservices-kubernetes-journey](https://github.com/SamehNajim/microservices-kubernetes-journey) | A 12-week lab on sagas, messaging, resilience and Kubernetes, built around one order system. In progress |
 | [ai-engineering-journey](https://github.com/SamehNajim/ai-engineering-journey) | An 8-week plan for moving from .NET into AI engineering: RAG, agents, MCP and evaluation. In progress |
@@ -32,6 +35,8 @@ Recent pull requests, submitted and not yet merged when this was written:
 - [npgsql/npgsql#6829](https://github.com/npgsql/npgsql/pull/6829): stop a failed transaction from being reported as committed in two-phase commit
 - [DapperLib/Dapper#2331](https://github.com/DapperLib/Dapper/pull/2331): stop large unsigned values from turning negative in mapped members
 - [dotnet/yarp#3099](https://github.com/dotnet/yarp/pull/3099): use `TimeProvider` for the rate limiter's delays
+- [dotnet/docs#57305](https://github.com/dotnet/docs/pull/57305): repair the LDAP injection guidance and add an escaping example
+- [dotnet/docs#57306](https://github.com/dotnet/docs/pull/57306): correct why rule CA1052 recommends static classes
 - [dotnet/docs#57302](https://github.com/dotnet/docs/pull/57302): correct what the Channels article says about closed channels and back pressure
 - [dotnet/docs#57301](https://github.com/dotnet/docs/pull/57301): correct how to replace a distributed cache value
 
