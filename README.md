@@ -18,15 +18,15 @@ and the integrations between them.
 
 | Project | What it shows |
 | --- | --- |
-| [dotnet-failure-modes](https://github.com/SamehMohamedEl-Sayed/dotnet-failure-modes) | Lost updates, duplicate messages, cache stampedes and other backend failures, each with a test that reproduces it and a test that shows the fix. Includes guides to [distributed failures](https://github.com/SamehMohamedEl-Sayed/dotnet-failure-modes/blob/main/docs/distributed-failures.md) and [EF Core query costs](https://github.com/SamehMohamedEl-Sayed/dotnet-failure-modes/blob/main/docs/ef-core-queries.md) |
-| [AIAgent](https://github.com/SamehMohamedEl-Sayed/AIAgent) | A .NET 10 platform for running AI agents, with Clean Architecture, DDD, CQRS, a transactional outbox, multi-tenancy and provider failover. CI runs the tests, CodeQL and an image scan |
-| [microservices-kubernetes-journey](https://github.com/SamehMohamedEl-Sayed/microservices-kubernetes-journey) | A 12-week lab on sagas, messaging, resilience and Kubernetes, built around one order system. In progress |
-| [ai-engineering-journey](https://github.com/SamehMohamedEl-Sayed/ai-engineering-journey) | An 8-week plan for moving from .NET into AI engineering: RAG, agents, MCP and evaluation. In progress |
+| [dotnet-failure-modes](https://github.com/SamehNajim/dotnet-failure-modes) | Lost updates, duplicate messages, cache stampedes and other backend failures, each with a test that reproduces it and a test that shows the fix. Includes guides to [distributed failures](https://github.com/SamehNajim/dotnet-failure-modes/blob/main/docs/distributed-failures.md) and [EF Core query costs](https://github.com/SamehNajim/dotnet-failure-modes/blob/main/docs/ef-core-queries.md) |
+| [AIAgent](https://github.com/SamehNajim/AIAgent) | A .NET 10 platform for running AI agents, with Clean Architecture, DDD, CQRS, a transactional outbox, multi-tenancy and provider failover. CI runs the tests, CodeQL and an image scan |
+| [microservices-kubernetes-journey](https://github.com/SamehNajim/microservices-kubernetes-journey) | A 12-week lab on sagas, messaging, resilience and Kubernetes, built around one order system. In progress |
+| [ai-engineering-journey](https://github.com/SamehNajim/ai-engineering-journey) | An 8-week plan for moving from .NET into AI engineering: RAG, agents, MCP and evaluation. In progress |
 
 ## Open source
 
 My contributions and their real status are in the
-[open-source contributions log](https://github.com/SamehMohamedEl-Sayed/open-source-contributions-log).
+[open-source contributions log](https://github.com/SamehNajim/open-source-contributions-log).
 Recent pull requests, submitted and not yet merged when this was written:
 
 - [npgsql/npgsql#6829](https://github.com/npgsql/npgsql/pull/6829): stop a failed transaction from being reported as committed in two-phase commit
@@ -50,6 +50,6 @@ Recent pull requests, submitted and not yet merged when this was written:
 
 ## Contact
 
-Portfolio: [samehmohamedel-sayed.github.io](https://samehmohamedel-sayed.github.io/)
+Portfolio: [samehnajim.github.io](https://samehnajim.github.io/)
 
 Email: [samehm903@gmail.com](mailto:samehm903@gmail.com)
